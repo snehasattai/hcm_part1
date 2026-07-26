@@ -1,0 +1,15 @@
+{
+  "EMP1042": {
+    "2026-06": {"month": "2026-06", "gross_inr": 210000, "basic_inr": 84000, "hra_inr": 42000,
+      "special_allowance_inr": 84000, "employer_pf_inr": 1800, "deductions": {"pf_inr": 1800, "tds_inr": 38400, "lop_inr": 0},
+      "lop_days": 0, "net_pay_inr": 169800, "credited_on": "2026-06-30", "status": "published"},
+    "2026-05": {"month": "2026-05", "gross_inr": 210000, "basic_inr": 84000, "hra_inr": 42000,
+      "special_allowance_inr": 84000, "employer_pf_inr": 1800, "deductions": {"pf_inr": 1800, "tds_inr": 38400, "lop_inr": 13548},
+      "lop_days": 2, "net_pay_inr": 156252, "credited_on": "2026-05-29", "status": "published"}
+  },
+  "EMP1077": {
+    "2026-06": {"month": "2026-06", "gross_inr": 145000, "basic_inr": 58000, "hra_inr": 29000,
+      "special_allowance_inr": 58000, "employer_pf_inr": 1800, "deductions": {"pf_inr": 1800, "tds_inr": 18200, "lop_inr": 0},
+      "lop_days": 0, "net_pay_inr": 125000, "credited_on": "2026-06-30", "status": "published"}
+  }
+}

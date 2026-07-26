@@ -1,0 +1,23 @@
+# Core (everything below is needed to run the demo, evals and benchmark offline)
+numpy>=1.26
+scikit-learn>=1.4
+rank-bm25>=0.2.2
+tiktoken>=0.7
+PyYAML>=6.0
+python-dotenv>=1.0
+
+# UI (optional) — pandas/altair are imported directly by ui/app.py, not just
+# pulled in transitively via streamlit, so they're pinned explicitly here too.
+streamlit>=1.36
+pandas>=2.0
+altair>=5.0
+
+# Real providers (optional — set HCM_PROVIDER + HCM_API_KEY)
+# google-genai>=1.0
+# openai>=1.40
+
+# Drop-in graph runtime (optional — see graph/build.to_langgraph)
+# langgraph>=0.2
+
+# LLM-judged eval layer (optional — needs a real key, see evals/deepeval_suite.py)
+# deepeval>=1.0

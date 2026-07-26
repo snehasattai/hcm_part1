@@ -1,0 +1,29 @@
+# General-English + generic business vocabulary.
+# Used only by the lexical coverage gate: a query term is treated as
+# "domain-specific" (and therefore expected to appear in the policy corpus)
+# only if it is NOT in this list. Keeps the gate from firing on ordinary
+# modifiers like "senior" or "much" while still catching "sabbatical".
+a about above after again against all also am an and another any are as ask at
+back be because been before being below best better between both but by call
+can cannot could day days did do does doing done down during each early easy
+either else end ends ending enough even ever every exactly example few find
+finish finished first for from full further get gets getting give given go goes
+going good got great had happen happens happened has have having he her here
+hers him his how however if in include includes including into is it its itself
+just keep kept know known last late later least less let like likely long look
+lot made make makes making many may maybe me mean means might mine month months
+more most much must my myself near need needs needed never new next no nor not
+now number of off often on once one only or other others ought our ours out over
+own part per perhaps person place please point possible pretty put quick quite
+rather real really right same say says see seem seems senior junior several
+shall she should show shows side simply since so some someone something soon
+sort still such sure take takes taken tell than that the their theirs them then
+there these they thing things think this those though through time times to
+today together too took total under until up upon us use used using usual
+usually very want wants was way we week weeks well were what when where whether
+which while who whole whom why will with within without work works would year
+years yes yet you your yours
+amount amounts case cases company detail details due employee employer general
+information item items list lists money note notes option options offer offers
+process rate rates reason reasons rule rules staff standard type types value
+values rupee rupees dollar dollars inr usd eur currency

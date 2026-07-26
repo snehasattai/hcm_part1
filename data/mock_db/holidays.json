@@ -1,0 +1,11 @@
+{"2026": [
+  {"date": "2026-01-01", "name": "New Year's Day", "region": "ALL"},
+  {"date": "2026-01-15", "name": "Pongal", "region": "TN"},
+  {"date": "2026-01-26", "name": "Republic Day", "region": "ALL"},
+  {"date": "2026-03-04", "name": "Holi", "region": "ALL"},
+  {"date": "2026-04-14", "name": "Tamil New Year", "region": "TN"},
+  {"date": "2026-08-15", "name": "Independence Day", "region": "ALL"},
+  {"date": "2026-10-02", "name": "Gandhi Jayanti", "region": "ALL"},
+  {"date": "2026-10-20", "name": "Deepavali", "region": "ALL"},
+  {"date": "2026-12-25", "name": "Christmas", "region": "ALL"}
+]}
